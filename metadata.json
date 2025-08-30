@@ -1,0 +1,5 @@
+{
+  "name": "News Summarizer & Bias Detector",
+  "description": "An app that takes pasted news articles, summarizes them in simple language, and flags potential bias. Users can choose different tones: 'neutral summary', 'fact-only', or 'explain to a 10-year-old'.",
+  "requestFramePermissions": []
+}
